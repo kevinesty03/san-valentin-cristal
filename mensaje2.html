@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>❤️K y C❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- AUDIO -->
+    <audio id="musica" loop>
+        <source src="musica/romantica.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+
+        <h1 class="titulo-valentin-elegante">Para ti, mi amor</h1>
+
+        <h2 class="titulo-valentin">Agradecimientos</h2>
+
+        <p>
+            Te agradezco por ser tan linda conmigo, por haberme apoyado en todo momento,
+            por caminar a mi lado mi princesa hermosa, y por haberme dejado entrar en tu vida.
+            Cada momento a tu lado son los más especiales de mi vida,
+            así sean solo 5 minutos más 1 jejeje, yo sé que serán los mejores y ver como cada
+            pequeño detalle de amor y paciencia me acerco a ti, porque fuiste tú en cada mañana,
+            en cada tarde y en cada noche. 💕
+        </p>
+
+        <p>
+            Me encanta verte sonreír, me encantan esos ojos tan preciosos que tienes, me encanta 
+            morderte jejeje y no puedo hacer otra cosa más que admirar a la niña más hermosa del mundo.
+            Gracias por cruzarte en mi camino, por tu ternura y por todo lo que eres. 💕
+        </p>
+
+        <p>
+            Hoy, con el corazón en la mano, te elijo para que podamos vivir muchas
+            aventuras juntos, para caminar sin miedo y construir
+            recuerdos que siempre llevaré en mi corazón. 💕
+        </p>
+
+        <img src="imagenes/cristal4.jpeg" alt="Cristal" class="foto">
+
+        <h2 class="titulo-valentin">¿Cómo te conocí?</h2>
+
+        <p>
+            Te conocí en la universidad, y nunca olvidaré esa primera vez que te vi
+            en el primer piso. Solo pude quedarme admirando tu belleza,
+            hasta que me miraste a los ojos y en ese instante supe que algo
+            había cambiado dentro de mí. 💓
+
+            <br><br>
+
+            Desde ese momento supe que estaba flechado y que quería conocerte.
+            Luego te envie ese primer mensaje por Instagram, estaba muy nervioso,
+            pero si no lo hubiera enviado, jamás habría conocido a una maravillosa
+            persona como tú. 💓
+
+            <br><br>
+
+            Nunca olvidaré nuestro primer beso.
+            Estaba nervioso, sabía que iba a suceder, y aun así mi corazón latía
+            como nunca. Fue un día tan especial para mí, porque en ese momento entendí
+            lo enamorado que estaba de ti. 💓
+        </p>
+
+        <img src="imagenes/cristal3.jpeg" alt="Cristal" class="foto">
+
+        <h2 class="titulo-valentin">¿Por qué tú?</h2>
+
+        <p>
+        Porque contigo puedo ser yo mismo, sin miedo y sin dudas,
+        porque a tu lado me siento como un niño pequeño.
+        Me haces sentir en casa, incluso los momentos más simples se vuelven especiales,
+        y tu forma de querer me da confianza y mucho amor. 💘
+
+        <br><br>
+
+        Porque tu sonrisa ilumina mis días, tu voz calma mis pensamientos
+        y tu mirada tiene algo que siempre me atrapa.
+        Contigo aprendí que el amor también es tranquilidad,
+        apoyo sincero, complicidad y estar ahí sin necesidad de palabras. 💘
+
+        <br><br>
+
+        Y porque no te elijo solo hoy, te elijo cada día.
+        Te elijo para caminar juntos, para crecer, para soñar
+        y para escribir nuestra propia historia,
+        con paciencia y cariño por muchas aventuras juntos,
+        te amo. 💘
+        </p>
+
+        <div class="final">
+            <img src="imagenes/pie.png" alt="Te amo" class="pie-img">
+
+            <div class="botones-final">
+                <button onclick="volverMensaje1()"> Atrás 💌</button>
+                <button onclick="location.href='index.html'">Volver 💌</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="corazones">
+        <span>💖</span>
+        <span>💕</span>
+        <span>💘</span>
+        <span>❤️</span>
+        <span>💓</span>
+        <span>💗</span>
+    </div>
+
+    <script>
+        window.addEventListener("load", () => {
+            const permiso = localStorage.getItem("reproducirAudio");
+
+            if (permiso === "si") {
+                const audio = document.getElementById("musica");
+                audio.volume = 0.5;
+                audio.play().catch(() => {});
+                localStorage.removeItem("reproducirAudio");
+            }
+        });
+
+        function volverMensaje1() {
+            localStorage.setItem("reproducirAudio1", "si");
+            window.location.href = "mensaje1.html";
+        }
+    </script>
+
+</body>
+</html>

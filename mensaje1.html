@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>❤️K y C❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- AUDIO AUTOMÁTICO -->
+    <audio id="musica1" loop>
+        <source src="musica/romantica1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+
+        <h1 class="titulo-valentin-elegante">
+            Feliz San Valentín mi niña preciosa
+        </h1>
+
+
+        <!-- CORAZÓN + INICIALES -->
+        <div class="corazon-iniciales">
+            <img src="imagenes/cora.png" class="corazon-kc">
+            <span class="iniciales">K y C</span>
+        </div>
+
+        <img src="imagenes/cristal2.jpeg" alt="Cristal" class="foto">
+
+        <p>
+        Mi princesa hermosa desde que llegaste a mi vida, todo cambió para ser mejor. Mis días 
+        son más bonitos gracias a tu gran amor y tu cariño. Gracias por tu sonrisa, por tu tiempo,
+        por tu apoyo y por ser simplementente tú, sin perder tu esencia. 
+
+        <br><br>
+
+        Te quiero mucho mi amor. Aunque la distancia intente separarnos, nunca ha podido con lo
+        que siento por ti. Al contrario, mis sentimientos crecen cada día más, porque pienso en ti, 
+        te extraño y te llevo siempre en mi corazón. Este San Valentín quiero que sepas que eres muy 
+        importante para mí y que, sin importar nada, siempre te voy elegir. 
+        </p>
+
+        <p class="titulo-valentin">¿Seguimos un poquito más?</p>
+
+        <button onclick="continuar()">
+            💌 Continúa mi amor 💌
+        </button>
+
+    </div>
+
+    <script>
+        // Rebuscar si tiene permiso para reproducir música
+        window.addEventListener("load", () => {
+            const permiso = localStorage.getItem("reproducirAudio1");
+
+            if (permiso === "si") {
+                const audio = document.getElementById("musica1");
+                audio.volume = 0.5;
+                audio.play().catch(() => {});
+                localStorage.removeItem("reproducirAudio1");
+            }
+        });
+
+        function continuar() {
+            localStorage.setItem("reproducirAudio", "si");
+            window.location.href = "mensaje2.html";
+        }
+    </script>
+
+    <div class="corazones">
+        <span>💖</span>
+        <span>💕</span>
+        <span>💘</span>
+        <span>❤️</span>
+        <span>💓</span>
+        <span>💗</span>
+    </div>
+
+</body>
+</html>

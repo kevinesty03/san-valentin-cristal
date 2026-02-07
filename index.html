@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>❤️K y C❤️ </title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="titulo-valentin-elegante">¿Estás lista?</h1>
+
+        <p>
+            Lo que estás a punto de ver  
+            viene directo desde mi corazón 
+        </p>
+        
+        <img src="imagenes/inicio.png" alt="Inicio" class="imagen-inicio">
+
+        <button onclick="iniciar()">
+            Empezar 💌
+        </button>
+    </div>
+
+    <script>
+        function iniciar() {
+            localStorage.setItem("reproducirAudio1", "si");
+            window.location.href = "mensaje1.html";
+        }
+    </script>
+
+</body>
+</html>
